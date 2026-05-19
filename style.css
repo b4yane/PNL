@@ -4,6 +4,18 @@ body {
     margin-bottom:1 rem;
     text-align: center;
     background-color: rgb(23, 30, 36);
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+main {
+    flex: 1; 
 }
 
 nav {
@@ -22,6 +34,12 @@ nav ul {
   gap: 1.5rem;
 }
 
+a {
+  color: white;        
+  text-decoration: none; 
+  font-weight: bold;
+  transition: color 0.2s;
+}
 
 nav a {
   color: white;        
@@ -68,6 +86,10 @@ h3 {
     color: white;
 }
 
+.description-text {
+    padding: 50px 100px;
+}
+
 .titre-album-qlf {
     color: rgb(199, 69, 112);
 }
@@ -91,33 +113,35 @@ h3 {
     gap: 1rem;
     justify-content: center; 
     max-width: 100%; 
+    padding: 40px 20px;
+    margin: 0 auto;
 }
 
-@media screen and (min-width:576) {
+@media screen and (min-width:576px) {
     .gallery {
         width:500px;
     }
 }
 
-@media screen and (min-width:768) {
+@media screen and (min-width:768px) {
     .gallery {
         width:700px;
     }
 }
 
-@media screen and (min-width:992) {
+@media screen and (min-width:992px) {
     .gallery {
         width:900px;
     }
 }
 
-@media screen and (min-width:1200) {
+@media screen and (min-width:1200px) {
     .gallery {
         width:1100px;
     }
 }
 
-@media screen and (min-width:1400) {
+@media screen and (min-width:1400px) {
     .gallery {
         width:1300px;
     }
@@ -165,6 +189,7 @@ h3 {
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-bottom: 50px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -178,6 +203,15 @@ h3 {
 .card-index:hover {
   transform: scale(1.02); 
   box-shadow: 0 6px 16px rgba(0,0,0,0.15); 
+}
+
+.playlist-container {
+    display: flex;
+    gap: 2rem;
+    max-width: 800px;
+    padding: 50px 20px ;
+    margin: 0 auto;
+    align-items: flex-start;
 }
 
 .album-titre-display-qlf {
@@ -392,4 +426,79 @@ h3 {
 
 .my-form button:hover {
     background: #28438b;
+}
+
+footer {
+    background-color: rgb(12, 15, 18);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 24px;
+    margin: 0 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #0077b5; 
+    transform: scale(1.2);
+}
+
+.social-links a:first-child:hover {
+    color: #6e5494; 
+}
+
+.separateur {
+  width: 50px;
+  border: 0;
+  border-top: 1px solid #5a5a5a;
+  margin: 15px auto;
+}
+
+.pnl-cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; 
+    margin-bottom: 40px;
+}
+
+.pnl-card {
+    background-color: #151f28; 
+    border: 1px solid #22313f;
+    border-radius: 10px;
+    padding: 30px 25px;
+    flex: 1;
+    min-width: 280px; 
+    max-width: 350px;
+    text-align: left; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.pnl-card h3 {
+    font-size: 20px;
+    color: #fff;
+    margin: 15px 0 10px 0;
+}
+
+.pnl-card p {
+    font-size: 14px;
+    color: #94a3b8; 
+    line-height: 1.6;
+}
+
+.pnl-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2); 
+    border-color: #38bdf8;
 }
